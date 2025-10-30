@@ -36,4 +36,10 @@ public class CalculatriceTest {
         Calculatrice calc = new Calculatrice();
         assertThrows(IllegalArgumentException.class, () -> calc.division(5, 0));
     }
+
+    @Test
+    void testDivisionParZeroooooo() {
+        Calculatrice calc = new Calculatrice();
+        assertThrows(IllegalArgumentException.class, () -> calc.division(5, 0));
+    }
 }
